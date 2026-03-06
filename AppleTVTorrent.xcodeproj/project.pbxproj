@@ -1,0 +1,547 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		008C40EA7540EEFD91E06A39 /* CatalogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D4E11466BC86A95DF84F1DE /* CatalogView.swift */; };
+		067030C027130FB51FBBA63C /* StreamingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44C12641DBDD260C946384AA /* StreamingViewModel.swift */; };
+		21B9B715B8514A4D07DCD9DF /* RemotePlaybackManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D74FDBEC5C116FB31E28759D /* RemotePlaybackManager.swift */; };
+		24B49C96D024211A0F29D495 /* WatchHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47ACEED2885856A756A41370 /* WatchHistoryStore.swift */; };
+		37070CEC0FDC57DB3C38BCD4 /* SourceSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 522CE563891887A92248AC7E /* SourceSelectionView.swift */; };
+		3FFC8D2C50776D076E25682B /* TorrentioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31A969B3EECCDB3748F1B6C /* TorrentioService.swift */; };
+		46A2FAD3C61D8CA81287536C /* OpenSubtitlesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6450C7C9F025FE746A6CC48 /* OpenSubtitlesService.swift */; };
+		4959238E662CFB2585F94F3E /* SubtitleSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2206E6EF9A0CB85872A2B4F /* SubtitleSelectionView.swift */; };
+		4B9D89C782E9C805D7F3FB36 /* PlaybackPolicies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02F908A5B7C58E9FA5E14209 /* PlaybackPolicies.swift */; };
+		4C6541FD2F9C4C46AB6F5A33 /* MediaDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9475DE5CA59CFB7052E939F9 /* MediaDetailView.swift */; };
+		5EDFB86F7BD107932C1AE90B /* RemotePlayerSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159A1FDDF43AAD94C647B76B /* RemotePlayerSettingsView.swift */; };
+		5F34B431A747E34663B90D5B /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7CE9683EC2D9805AD90BA50 /* Models.swift */; };
+		64D3C32AAA202F1C984F6964 /* SourceToolbarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C455F9CB918A565B99E42A96 /* SourceToolbarView.swift */; };
+		65704DB877FB40E35A09CFB9 /* VLCKitSPM in Frameworks */ = {isa = PBXBuildFile; productRef = A0C712CB69C91D30EBC82779 /* VLCKitSPM */; };
+		6BC58CF6726AC6F7BC460469 /* SubtitleStylePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AC3701ACE7A8AD1F23A413F /* SubtitleStylePanel.swift */; };
+		6BF6B4D9DB87908ACED0C445 /* EpisodeSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDA280991C17F25AE686CF80 /* EpisodeSelectionView.swift */; };
+		7489227E4468D5D767E47EB6 /* SourceCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D117748908CC5AB6DA69198 /* SourceCardView.swift */; };
+		86DC47EE63B759DA2CE3B247 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 212ECCAD722A874E3E2B5DC8 /* ContentView.swift */; };
+		8AF5EE45C9FE38C5D19505A6 /* VLCVideoPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDB3AB8CCEFF39271AABCFA5 /* VLCVideoPlayer.swift */; };
+		AA11BB22CC33DD44EE55FF01 /* VLCStartupPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11BB22CC33DD44EE55FF11 /* VLCStartupPolicy.swift */; };
+		AA11BB22CC33DD44EE55FF02 /* VLCStartupCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11BB22CC33DD44EE55FF12 /* VLCStartupCoordinator.swift */; };
+		8BF00DFB403A96B9D9F28AE2 /* SubtitleSearchPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A231436728C3E8FBCE059D8B /* SubtitleSearchPanel.swift */; };
+		9810ADDF686BE9B41471503E /* AVPlayerObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D20DFD9730A7F7F322E5403 /* AVPlayerObserver.swift */; };
+		9B23BF17D3DACC1CB3AFE514 /* SubtitleFocusCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5988962282E55D8669201455 /* SubtitleFocusCoordinator.swift */; };
+		9D0498E87953F05BD0F94C6F /* WatchedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93C7DF3621A01081E78413F6 /* WatchedView.swift */; };
+		9E86E193EBFEFD9E395DAC5A /* ServerSeekOverlayState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E7509DF3AEDBC181F9BB69 /* ServerSeekOverlayState.swift */; };
+		A524A9279FBCF424C34204F4 /* CardButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D03265BEFB92D1F4BE249E85 /* CardButtonStyle.swift */; };
+		B356CA2AB14CBAB6B8EC8207 /* LocalPlayerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C56487A9E45FB649569DF2D9 /* LocalPlayerScreen.swift */; };
+		B7C086B0BB088513BDB67E10 /* ExperimentalPlaybackManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C0AA9BFA51732BC60964B5B /* ExperimentalPlaybackManager.swift */; };
+		BA1DA8381268A905993AF73F /* ServerPlayerViewHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E9C3CA4088D1DF8119AB3D /* ServerPlayerViewHost.swift */; };
+		BD401AD7FE2D8D72B9CE5C37 /* SourceSortFilterEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A108D465BFD71F3134FEC81 /* SourceSortFilterEngine.swift */; };
+		C0CA84E2D6B305775DEFFFB8 /* AppLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA134C1D86D50E5238FEA970 /* AppLogger.swift */; };
+		C7A325F2136683F42D6790B7 /* ServerHUDComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82CF3C798E4502E8186615B6 /* ServerHUDComponents.swift */; };
+		C8142217AD37C434F64F7250 /* AppleTVTorrentApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8907A1956E497EBBFA933B25 /* AppleTVTorrentApp.swift */; };
+		CF0E94D3B5B9345939183AC5 /* ServerPlayerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02E6AC31516249ABCAD9B924 /* ServerPlayerScreen.swift */; };
+		D4D5126A9F19808F71C736AF /* RemoteServerClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BA7E67504ED7DA81FB5C93E /* RemoteServerClient.swift */; };
+		E26587A3A7AAE8F801C92AB6 /* ExperimentalAVPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A0F148B218BFAA3BA7FAE4B /* ExperimentalAVPlayerView.swift */; };
+		EDB5BB4C4AAA2DBB1E683292 /* LocalHLSServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F369C7C7A9C1C0BFE6D12C /* LocalHLSServer.swift */; };
+		F18CDE15598876E565FE8B9F /* libresolv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 7767F7B2BEA7690AC1FB637F /* libresolv.tbd */; };
+		F70BE7CD371B977CC9391BF3 /* TMDBService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5464A17BF7BEF8B4EC736DB /* TMDBService.swift */; };
+		FCC2BF1530C5A2F2E01ABD07 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 716C334366226BC874B773DC /* SearchView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		02E6AC31516249ABCAD9B924 /* ServerPlayerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerPlayerScreen.swift; sourceTree = "<group>"; };
+		02F908A5B7C58E9FA5E14209 /* PlaybackPolicies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackPolicies.swift; sourceTree = "<group>"; };
+		159A1FDDF43AAD94C647B76B /* RemotePlayerSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemotePlayerSettingsView.swift; sourceTree = "<group>"; };
+		212ECCAD722A874E3E2B5DC8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		21E9C3CA4088D1DF8119AB3D /* ServerPlayerViewHost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerPlayerViewHost.swift; sourceTree = "<group>"; };
+		2AC3701ACE7A8AD1F23A413F /* SubtitleStylePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleStylePanel.swift; sourceTree = "<group>"; };
+		2C0AA9BFA51732BC60964B5B /* ExperimentalPlaybackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExperimentalPlaybackManager.swift; sourceTree = "<group>"; };
+		37E7509DF3AEDBC181F9BB69 /* ServerSeekOverlayState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerSeekOverlayState.swift; sourceTree = "<group>"; };
+		44C12641DBDD260C946384AA /* StreamingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamingViewModel.swift; sourceTree = "<group>"; };
+		47ACEED2885856A756A41370 /* WatchHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchHistoryStore.swift; sourceTree = "<group>"; };
+		4D117748908CC5AB6DA69198 /* SourceCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceCardView.swift; sourceTree = "<group>"; };
+		522CE563891887A92248AC7E /* SourceSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceSelectionView.swift; sourceTree = "<group>"; };
+		52F369C7C7A9C1C0BFE6D12C /* LocalHLSServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalHLSServer.swift; sourceTree = "<group>"; };
+		52F93B89500BD995A1BD9A10 /* AppleTVTorrent.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppleTVTorrent.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5988962282E55D8669201455 /* SubtitleFocusCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleFocusCoordinator.swift; sourceTree = "<group>"; };
+		6A0F148B218BFAA3BA7FAE4B /* ExperimentalAVPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExperimentalAVPlayerView.swift; sourceTree = "<group>"; };
+		6E9BC4DD9BEAD052E220AE0D /* AppleTVTorrent-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "AppleTVTorrent-Bridging-Header.h"; sourceTree = "<group>"; };
+		716C334366226BC874B773DC /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		7767F7B2BEA7690AC1FB637F /* libresolv.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libresolv.tbd; path = usr/lib/libresolv.tbd; sourceTree = SDKROOT; };
+		7A108D465BFD71F3134FEC81 /* SourceSortFilterEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceSortFilterEngine.swift; sourceTree = "<group>"; };
+		7BA7E67504ED7DA81FB5C93E /* RemoteServerClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteServerClient.swift; sourceTree = "<group>"; };
+		82CF3C798E4502E8186615B6 /* ServerHUDComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerHUDComponents.swift; sourceTree = "<group>"; };
+		8907A1956E497EBBFA933B25 /* AppleTVTorrentApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleTVTorrentApp.swift; sourceTree = "<group>"; };
+		93C7DF3621A01081E78413F6 /* WatchedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchedView.swift; sourceTree = "<group>"; };
+		9475DE5CA59CFB7052E939F9 /* MediaDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaDetailView.swift; sourceTree = "<group>"; };
+		9D20DFD9730A7F7F322E5403 /* AVPlayerObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVPlayerObserver.swift; sourceTree = "<group>"; };
+		9D4E11466BC86A95DF84F1DE /* CatalogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatalogView.swift; sourceTree = "<group>"; };
+		A231436728C3E8FBCE059D8B /* SubtitleSearchPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleSearchPanel.swift; sourceTree = "<group>"; };
+		A7CE9683EC2D9805AD90BA50 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		AA11BB22CC33DD44EE55FF11 /* VLCStartupPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VLCStartupPolicy.swift; sourceTree = "<group>"; };
+		AA11BB22CC33DD44EE55FF12 /* VLCStartupCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VLCStartupCoordinator.swift; sourceTree = "<group>"; };
+		B2206E6EF9A0CB85872A2B4F /* SubtitleSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleSelectionView.swift; sourceTree = "<group>"; };
+		B6450C7C9F025FE746A6CC48 /* OpenSubtitlesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenSubtitlesService.swift; sourceTree = "<group>"; };
+		BDA280991C17F25AE686CF80 /* EpisodeSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpisodeSelectionView.swift; sourceTree = "<group>"; };
+		C31A969B3EECCDB3748F1B6C /* TorrentioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentioService.swift; sourceTree = "<group>"; };
+		C455F9CB918A565B99E42A96 /* SourceToolbarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceToolbarView.swift; sourceTree = "<group>"; };
+		C56487A9E45FB649569DF2D9 /* LocalPlayerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalPlayerScreen.swift; sourceTree = "<group>"; };
+		D03265BEFB92D1F4BE249E85 /* CardButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardButtonStyle.swift; sourceTree = "<group>"; };
+		D5464A17BF7BEF8B4EC736DB /* TMDBService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TMDBService.swift; sourceTree = "<group>"; };
+		D74FDBEC5C116FB31E28759D /* RemotePlaybackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemotePlaybackManager.swift; sourceTree = "<group>"; };
+		EA134C1D86D50E5238FEA970 /* AppLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLogger.swift; sourceTree = "<group>"; };
+		FDB3AB8CCEFF39271AABCFA5 /* VLCVideoPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VLCVideoPlayer.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A0CFF75E6F0C5EEC4DD352E2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F18CDE15598876E565FE8B9F /* libresolv.tbd in Frameworks */,
+				65704DB877FB40E35A09CFB9 /* VLCKitSPM in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B6A78ADC8241E387746CDDC /* Foundation */ = {
+			isa = PBXGroup;
+			children = (
+				EA134C1D86D50E5238FEA970 /* AppLogger.swift */,
+				02F908A5B7C58E9FA5E14209 /* PlaybackPolicies.swift */,
+			);
+			path = Foundation;
+			sourceTree = "<group>";
+		};
+		4CB5E49B3D85C209844BBE8C /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				6E9BC4DD9BEAD052E220AE0D /* AppleTVTorrent-Bridging-Header.h */,
+				8907A1956E497EBBFA933B25 /* AppleTVTorrentApp.swift */,
+				D03265BEFB92D1F4BE249E85 /* CardButtonStyle.swift */,
+				9D4E11466BC86A95DF84F1DE /* CatalogView.swift */,
+				212ECCAD722A874E3E2B5DC8 /* ContentView.swift */,
+				BDA280991C17F25AE686CF80 /* EpisodeSelectionView.swift */,
+				6A0F148B218BFAA3BA7FAE4B /* ExperimentalAVPlayerView.swift */,
+				2C0AA9BFA51732BC60964B5B /* ExperimentalPlaybackManager.swift */,
+				52F369C7C7A9C1C0BFE6D12C /* LocalHLSServer.swift */,
+				9475DE5CA59CFB7052E939F9 /* MediaDetailView.swift */,
+				A7CE9683EC2D9805AD90BA50 /* Models.swift */,
+				B6450C7C9F025FE746A6CC48 /* OpenSubtitlesService.swift */,
+				D74FDBEC5C116FB31E28759D /* RemotePlaybackManager.swift */,
+				159A1FDDF43AAD94C647B76B /* RemotePlayerSettingsView.swift */,
+				7BA7E67504ED7DA81FB5C93E /* RemoteServerClient.swift */,
+				716C334366226BC874B773DC /* SearchView.swift */,
+				21E9C3CA4088D1DF8119AB3D /* ServerPlayerViewHost.swift */,
+				522CE563891887A92248AC7E /* SourceSelectionView.swift */,
+				44C12641DBDD260C946384AA /* StreamingViewModel.swift */,
+				B2206E6EF9A0CB85872A2B4F /* SubtitleSelectionView.swift */,
+				D5464A17BF7BEF8B4EC736DB /* TMDBService.swift */,
+				C31A969B3EECCDB3748F1B6C /* TorrentioService.swift */,
+				FDB3AB8CCEFF39271AABCFA5 /* VLCVideoPlayer.swift */,
+				93C7DF3621A01081E78413F6 /* WatchedView.swift */,
+				47ACEED2885856A756A41370 /* WatchHistoryStore.swift */,
+				2B6A78ADC8241E387746CDDC /* Foundation */,
+				AA11BB22CC33DD44EE55FF20 /* Playback */,
+				A7F6CF95F5B5B751DE8E1C8B /* Player */,
+				6387BFC27BAC10FC2E9CF027 /* Source */,
+				862137FF3B54A0881A370959 /* Subtitle */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		6387BFC27BAC10FC2E9CF027 /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				4D117748908CC5AB6DA69198 /* SourceCardView.swift */,
+				7A108D465BFD71F3134FEC81 /* SourceSortFilterEngine.swift */,
+				C455F9CB918A565B99E42A96 /* SourceToolbarView.swift */,
+			);
+			path = Source;
+			sourceTree = "<group>";
+		};
+		862137FF3B54A0881A370959 /* Subtitle */ = {
+			isa = PBXGroup;
+			children = (
+				5988962282E55D8669201455 /* SubtitleFocusCoordinator.swift */,
+				A231436728C3E8FBCE059D8B /* SubtitleSearchPanel.swift */,
+				2AC3701ACE7A8AD1F23A413F /* SubtitleStylePanel.swift */,
+			);
+			path = Subtitle;
+			sourceTree = "<group>";
+		};
+		AA11BB22CC33DD44EE55FF20 /* Playback */ = {
+			isa = PBXGroup;
+			children = (
+				AA11BB22CC33DD44EE55FF12 /* VLCStartupCoordinator.swift */,
+				AA11BB22CC33DD44EE55FF11 /* VLCStartupPolicy.swift */,
+			);
+			path = Playback;
+			sourceTree = "<group>";
+		};
+		A7F6CF95F5B5B751DE8E1C8B /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				9D20DFD9730A7F7F322E5403 /* AVPlayerObserver.swift */,
+				C56487A9E45FB649569DF2D9 /* LocalPlayerScreen.swift */,
+				82CF3C798E4502E8186615B6 /* ServerHUDComponents.swift */,
+				02E6AC31516249ABCAD9B924 /* ServerPlayerScreen.swift */,
+				37E7509DF3AEDBC181F9BB69 /* ServerSeekOverlayState.swift */,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
+		ACF4AFFF5BF0740381C26E2A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7767F7B2BEA7690AC1FB637F /* libresolv.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E9AA107AA9CF1F528310C46A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				52F93B89500BD995A1BD9A10 /* AppleTVTorrent.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F1C3C54B3C48306B9613C3A8 = {
+			isa = PBXGroup;
+			children = (
+				4CB5E49B3D85C209844BBE8C /* Sources */,
+				ACF4AFFF5BF0740381C26E2A /* Frameworks */,
+				E9AA107AA9CF1F528310C46A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8C6921F1B8273D2B74810B91 /* AppleTVTorrent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C8F24E2A80C0B457D94EE87F /* Build configuration list for PBXNativeTarget "AppleTVTorrent" */;
+			buildPhases = (
+				EDDB5A6A75305A3760A02690 /* Sources */,
+				A0CFF75E6F0C5EEC4DD352E2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AppleTVTorrent;
+			packageProductDependencies = (
+				A0C712CB69C91D30EBC82779 /* VLCKitSPM */,
+			);
+			productName = AppleTVTorrent;
+			productReference = 52F93B89500BD995A1BD9A10 /* AppleTVTorrent.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		11DF9F386A7E73A3E758765E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 7710D735291F82C759ADA676 /* Build configuration list for PBXProject "AppleTVTorrent" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F1C3C54B3C48306B9613C3A8;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				48137415A25316A295C9C703 /* XCRemoteSwiftPackageReference "vlckit-spm" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8C6921F1B8273D2B74810B91 /* AppleTVTorrent */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EDDB5A6A75305A3760A02690 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9810ADDF686BE9B41471503E /* AVPlayerObserver.swift in Sources */,
+				C0CA84E2D6B305775DEFFFB8 /* AppLogger.swift in Sources */,
+				C8142217AD37C434F64F7250 /* AppleTVTorrentApp.swift in Sources */,
+				A524A9279FBCF424C34204F4 /* CardButtonStyle.swift in Sources */,
+				008C40EA7540EEFD91E06A39 /* CatalogView.swift in Sources */,
+				86DC47EE63B759DA2CE3B247 /* ContentView.swift in Sources */,
+				6BF6B4D9DB87908ACED0C445 /* EpisodeSelectionView.swift in Sources */,
+				E26587A3A7AAE8F801C92AB6 /* ExperimentalAVPlayerView.swift in Sources */,
+				B7C086B0BB088513BDB67E10 /* ExperimentalPlaybackManager.swift in Sources */,
+				EDB5BB4C4AAA2DBB1E683292 /* LocalHLSServer.swift in Sources */,
+				B356CA2AB14CBAB6B8EC8207 /* LocalPlayerScreen.swift in Sources */,
+				4C6541FD2F9C4C46AB6F5A33 /* MediaDetailView.swift in Sources */,
+				5F34B431A747E34663B90D5B /* Models.swift in Sources */,
+				46A2FAD3C61D8CA81287536C /* OpenSubtitlesService.swift in Sources */,
+				4B9D89C782E9C805D7F3FB36 /* PlaybackPolicies.swift in Sources */,
+				21B9B715B8514A4D07DCD9DF /* RemotePlaybackManager.swift in Sources */,
+				5EDFB86F7BD107932C1AE90B /* RemotePlayerSettingsView.swift in Sources */,
+				D4D5126A9F19808F71C736AF /* RemoteServerClient.swift in Sources */,
+				FCC2BF1530C5A2F2E01ABD07 /* SearchView.swift in Sources */,
+				C7A325F2136683F42D6790B7 /* ServerHUDComponents.swift in Sources */,
+				CF0E94D3B5B9345939183AC5 /* ServerPlayerScreen.swift in Sources */,
+				BA1DA8381268A905993AF73F /* ServerPlayerViewHost.swift in Sources */,
+				9E86E193EBFEFD9E395DAC5A /* ServerSeekOverlayState.swift in Sources */,
+				7489227E4468D5D767E47EB6 /* SourceCardView.swift in Sources */,
+				37070CEC0FDC57DB3C38BCD4 /* SourceSelectionView.swift in Sources */,
+				BD401AD7FE2D8D72B9CE5C37 /* SourceSortFilterEngine.swift in Sources */,
+				64D3C32AAA202F1C984F6964 /* SourceToolbarView.swift in Sources */,
+				067030C027130FB51FBBA63C /* StreamingViewModel.swift in Sources */,
+				9B23BF17D3DACC1CB3AFE514 /* SubtitleFocusCoordinator.swift in Sources */,
+				8BF00DFB403A96B9D9F28AE2 /* SubtitleSearchPanel.swift in Sources */,
+				4959238E662CFB2585F94F3E /* SubtitleSelectionView.swift in Sources */,
+				6BC58CF6726AC6F7BC460469 /* SubtitleStylePanel.swift in Sources */,
+				F70BE7CD371B977CC9391BF3 /* TMDBService.swift in Sources */,
+				3FFC8D2C50776D076E25682B /* TorrentioService.swift in Sources */,
+				8AF5EE45C9FE38C5D19505A6 /* VLCVideoPlayer.swift in Sources */,
+				AA11BB22CC33DD44EE55FF02 /* VLCStartupCoordinator.swift in Sources */,
+				AA11BB22CC33DD44EE55FF01 /* VLCStartupPolicy.swift in Sources */,
+				24B49C96D024211A0F29D495 /* WatchHistoryStore.swift in Sources */,
+				9D0498E87953F05BD0F94C6F /* WatchedView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0C74F61736E2C8636610F694 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2B50E847BC9E432990333341 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		59A86C52C860A0368B6B2190 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9DZ4J368SV;
+				ENABLE_PREVIEWS = YES;
+				"EXCLUDED_ARCHS[sdk=appletvsimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/CoreEngine/build/Headers";
+				INFOPLIST_KEY_CFBundleDisplayName = LuminaTV;
+				INFOPLIST_KEY_NSAppTransportSecurity = "<dict><key>NSAllowsArbitraryLoads</key><true/></dict>";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/CoreEngine";
+				MARKETING_VERSION = 1.0.0;
+				"OTHER_LDFLAGS[sdk=appletvos*]" = "-lengine_tvos";
+				"OTHER_LDFLAGS[sdk=appletvsimulator*]" = "-lengine_tvossim";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ismail-tsoft.AppleTVTorrent";
+				SDKROOT = appletvos;
+				SWIFT_OBJC_BRIDGING_HEADER = "Sources/AppleTVTorrent-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 15.0;
+			};
+			name = Release;
+		};
+		9F322C0309959418161B67A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9DZ4J368SV;
+				ENABLE_PREVIEWS = YES;
+				"EXCLUDED_ARCHS[sdk=appletvsimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/CoreEngine/build/Headers";
+				INFOPLIST_KEY_CFBundleDisplayName = LuminaTV;
+				INFOPLIST_KEY_NSAppTransportSecurity = "<dict><key>NSAllowsArbitraryLoads</key><true/></dict>";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/CoreEngine";
+				MARKETING_VERSION = 1.0.0;
+				"OTHER_LDFLAGS[sdk=appletvos*]" = "-lengine_tvos";
+				"OTHER_LDFLAGS[sdk=appletvsimulator*]" = "-lengine_tvossim";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ismail-tsoft.AppleTVTorrent";
+				SDKROOT = appletvos;
+				SWIFT_OBJC_BRIDGING_HEADER = "Sources/AppleTVTorrent-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 15.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7710D735291F82C759ADA676 /* Build configuration list for PBXProject "AppleTVTorrent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B50E847BC9E432990333341 /* Debug */,
+				0C74F61736E2C8636610F694 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C8F24E2A80C0B457D94EE87F /* Build configuration list for PBXNativeTarget "AppleTVTorrent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F322C0309959418161B67A2 /* Debug */,
+				59A86C52C860A0368B6B2190 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		48137415A25316A295C9C703 /* XCRemoteSwiftPackageReference "vlckit-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tylerjonesio/vlckit-spm";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A0C712CB69C91D30EBC82779 /* VLCKitSPM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 48137415A25316A295C9C703 /* XCRemoteSwiftPackageReference "vlckit-spm" */;
+			productName = VLCKitSPM;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 11DF9F386A7E73A3E758765E /* Project object */;
+}

@@ -1,0 +1,45 @@
+name: AppleTVTorrent
+options:
+  bundleIdPrefix: com.ismail-tsoft
+packages:
+  VLCKit:
+    url: https://github.com/tylerjonesio/vlckit-spm
+    from: 3.6.0
+targets:
+  AppleTVTorrent:
+    type: application
+    platform: tvOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: Sources
+    resources:
+      - path: Assets.xcassets
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: LuminaTV
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_NSAppTransportSecurity: "<dict><key>NSAllowsArbitraryLoads</key><true/></dict>"
+        ASSETCATALOG_COMPILER_APPICON_NAME: "App Icon & Top Shelf Image"
+        EXCLUDED_ARCHS[sdk=appletvsimulator*]: x86_64
+        ENABLE_PREVIEWS: YES
+        DEVELOPMENT_TEAM: "" # Can be filled in by user in Xcode
+        MARKETING_VERSION: 1.0.0
+        CURRENT_PROJECT_VERSION: 1
+        SWIFT_OBJC_BRIDGING_HEADER: "Sources/AppleTVTorrent-Bridging-Header.h"
+        HEADER_SEARCH_PATHS:
+          - $(SRCROOT)/CoreEngine/build/Headers
+        LIBRARY_SEARCH_PATHS:
+          - $(SRCROOT)/CoreEngine
+      configs:
+        Debug:
+          OTHER_LDFLAGS[sdk=appletvos*]: "-lengine_tvos"
+          OTHER_LDFLAGS[sdk=appletvsimulator*]: "-lengine_tvossim"
+        Release:
+          OTHER_LDFLAGS[sdk=appletvos*]: "-lengine_tvos"
+          OTHER_LDFLAGS[sdk=appletvsimulator*]: "-lengine_tvossim"
+    dependencies:
+      - sdk: libresolv.tbd
+      - package: VLCKit
+        product: VLCKitSPM
